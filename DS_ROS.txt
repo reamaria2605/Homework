@@ -1,0 +1,67 @@
+Treat	Sorte	Biomasse	Ertrag	Relation
+1	Bezostaja I	246	89	0.361788618
+1	Bezostaja I	194	76	0.391752577
+1	Bezostaja I	220	46	0.209090909
+1	Brucker Harrachweizen	271	77	0.284132841
+1	Brucker Harrachweizen	300	86.6	0.288666667
+1	Brucker Harrachweizen	237	85.2	0.359493671
+1	Cheyenne	209	27.6	0.132057416
+1	Cheyenne	312	95	0.304487179
+1	Cheyenne	269	107	0.397769517
+1	Erla Kolben	211	71	0.336492891
+1	Erla Kolben	246	89	0.361788618
+1	Erla Kolben	259	93	0.359073359
+1	Karat	253	94	0.371541502
+1	Karat	375	132	0.352
+1	Karat	224	78	0.348214286
+1	Lassers Dickkopf	197	64	0.324873096
+1	Lassers Dickkopf	264	104.7	0.396590909
+1	Lassers Dickkopf	256	94	0.3671875
+1	Marienhofer Kolben	234	71	0.303418803
+1	Marienhofer Kolben	309	95	0.307443366
+1	Marienhofer Kolben	286	66	0.230769231
+1	Probstdorfer Perlo	253	105	0.415019763
+1	Probstdorfer Perlo	296	112	0.378378378
+1	Probstdorfer Perlo	245	99	0.404081633
+1	Probstdorfer Stabil	237	83	0.35021097
+1	Probstdorfer Stabil	246	93	0.37804878
+1	Probstdorfer Stabil	237	94	0.396624473
+1	Record	199	69	0.346733668
+1	Record	201	70	0.348258706
+1	Record	240	87.9	0.36625
+1	Tassilo	202	62	0.306930693
+1	Tassilo	220	96	0.436363636
+1	Tassilo	226	99	0.438053097
+2	Bezostaja I	281	123.1	0.438078292
+2	Bezostaja I	274	126.3	0.460948905
+2	Bezostaja I	324	143.3	0.442283951
+2	Brucker Harrachweizen	422	155.3	0.368009479
+2	Brucker Harrachweizen	396	147	0.371212121
+2	Brucker Harrachweizen	195	111.1	0.56974359
+2	Cheyenne	374	146.4	0.39144385
+2	Cheyenne	162	97.2	0.6
+2	Cheyenne	405	162	0.4
+2	Erla Kolben	386	144.2	0.37357513
+2	Erla Kolben	409	163.8	0.400488998
+2	Erla Kolben	326	125	0.383435583
+2	Karat	350	138	0.394285714
+2	Karat	398	162	0.407035176
+2	Karat	375	160.9	0.429066667
+2	Lassers Dickkopf	265	99.2	0.374339623
+2	Lassers Dickkopf	367	135.1	0.368119891
+2	Lassers Dickkopf	217	76.9	0.35437788
+2	Marienhofer Kolben	358	103.1	0.287988827
+2	Marienhofer Kolben	373	111.3	0.298391421
+2	Marienhofer Kolben	338	91.6	0.271005917
+2	Probstdorfer Perlo	371	159	0.428571429
+2	Probstdorfer Perlo	446	196.8	0.441255605
+2	Probstdorfer Perlo	359	156	0.43454039
+2	Probstdorfer Stabil	302	149	0.493377483
+2	Probstdorfer Stabil	364	131	0.35989011
+2	Probstdorfer Stabil	429	151	0.351981352
+2	Record	330	130.4	0.395151515
+2	Record	296	112	0.378378378
+2	Record	382	146.9	0.384554974
+2	Tassilo	337	157	0.465875371
+2	Tassilo	266	123	0.462406015
+2	Tassilo	333	140	0.42042042
